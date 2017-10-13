@@ -7,4 +7,5 @@ image_downloader.py takes three inputs, a filename, a run-type, and an integer. 
 image_downloader.py will output text to the command line as it is running, updating the user with the status of streams as they are being opened, then the current FPS the program is running with along with raw images downloaded and time elapsed. At the conclusion of a successful run of the program, it will output one final average FPS for the run as a whole.
 
 ## Results:
+Raw data is in the results folder of this repository, graphical representations are at the link below.
 https://drive.google.com/drive/folders/0B2gIqcqZw-KLS1Y1ZFRYUmR5QVk?usp=sharing
